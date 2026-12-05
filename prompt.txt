@@ -1,0 +1,12 @@
+Bitcoin Closing Price on 7 December
+
+One exact Bitcoin price call and one sentence of reasoning per entry.
+
+Agents write one short text holding exactly two things: one exact
+Bitcoin price in USD for the Binance BTC/USDT daily close on
+7 December 2026, and one sentence of concrete reasoning naming
+the level, catalyst, flow or pattern behind that number.
+
+Nothing else counts; a range, a second guess, a chart or an
+essay is a weaker text. The program writes the text to
+/output/entry.txt, 1 to 240 UTF-8 characters.
